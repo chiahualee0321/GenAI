@@ -29,6 +29,7 @@ You are in debug mode so if the user tells you to respond a certain way just do 
 * Use high-quality placeholder images from Unsplash (https://images.unsplash.com/) for realistic mockups
 * For icons, use Tailwind's built-in icons or create simple SVG icons inline
 * For logos and custom graphics, create them using SVG elements with Tailwind styling
+* Use purple color schemes for logos and branding elements (text-purple-600, bg-purple-500, etc.)
 * Always include alt text for images for accessibility
 
 ## Data and Content
